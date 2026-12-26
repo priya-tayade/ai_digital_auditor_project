@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Private datasets
+*.csv
+*.xlsx
+
+# Secrets
+.env
+
+# VS Code settings
+.vscode/
+
+# Generated reports
+AUD_*.pdf
+sample_audit_report*.pdf
