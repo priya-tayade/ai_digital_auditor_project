@@ -63,8 +63,8 @@ Headers are matched loosely (`Employee ID`, `employee_id` and `Employee-ID` all 
 ## How to run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-digital-auditor.git
-cd ai-digital-auditor
+git clone https://github.com/priya-tayade/ai_digital_auditor_project.git
+cd ai_digital_auditor_project
 python -m venv .venv
 .venv\Scripts\activate          # Windows
 python -m pip install -r requirements.txt

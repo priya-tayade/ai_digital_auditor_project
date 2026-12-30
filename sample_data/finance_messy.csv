@@ -1,0 +1,8 @@
+Employee ID;Pay Period;Paid Amount;Note
+E101;Dec-2026;30000;ok
+E102;Dec-2026;44000;paid short
+E103;Dec-2026;28500;café bonus
+E105;Dec-2026;51000;ok
+E105;Dec-2026;51000;paid twice
+E106;Dec-2026;abc;typo
+E999;Dec-2026;25000;not in HR

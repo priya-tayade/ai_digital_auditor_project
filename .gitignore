@@ -24,3 +24,7 @@ __pycache__/
 # Generated reports
 AUD_*.pdf
 sample_audit_report*.pdf
+# Keep the synthetic sample data (the *.csv rule above hides it)
+!sample_data/*.csv
+!phase3/*.csv
+/AUD-*.pdf
